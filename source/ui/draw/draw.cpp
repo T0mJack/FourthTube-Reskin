@@ -541,7 +541,7 @@ void Draw_touch_pos(void) {
 
 void Draw_top_ui(void) {
 	Draw_texture(var_square_image[0], LIGHT0_BACK_COLOR, 0.0, 0.0, 400.0, 15.0);
-	Draw_texture(wifi_icon_image[var_wifi_signal], DEF_DRAW_NO_COLOR, 360.0, 0.0, 15.0, 15.0);
+	Draw_texture(wifi_icon_image[var_wifi_signal], DEF_DRAW_NO_COLOR, 360.0, 0.0, 30.0, 15.0);
 	Draw_texture(battery_level_icon_image[var_battery_level_raw / 5], DEF_DRAW_NO_COLOR, 315.0, 0.0, 30.0, 15.0);
 	Draw_texture(eco_image[var_eco_mode], DEF_DRAW_NO_COLOR, 345.0, 0.0, 15.0, 15.0);
 	if (var_battery_charge) {
